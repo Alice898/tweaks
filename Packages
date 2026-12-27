@@ -1,0 +1,44 @@
+Package: local.safarixreuse
+Version: 0.5.7
+Architecture: iphoneos-arm64e
+Maintainer: Local
+Depends: com.0xkuj.safarix (= 1.9.9.1), mobilesubstrate
+Filename: debs/local.safarixreuse_0.5.7_iphoneos-arm64e.deb
+Size: 41924
+MD5sum: ede99b57994d6d9378440d4cae84b730
+SHA1: 81e723e522df30567ea495a32a5ade736bc880db
+SHA256: e92cc14c64ea15ebdcd0d226ad92222dfee2af99e6447213054d7e3f025b0504
+Section: Tweaks
+Description: Replace the Safari start page with the local portal and reuse its tab.
+Name: SafariX Reuse Tab
+
+Package: local.snapper4chord
+Version: 0.4.16
+Architecture: iphoneos-arm64e
+Maintainer: Local
+Depends: mobilesubstrate, firmware (>= 17.3.1), com.axs.snapper4 (= 5.2.0-45)
+Filename: debs/Snapper4Quiet_0.4.16_iphoneos-arm64e.deb
+Size: 12196
+MD5sum: 95fd539da1a3dfdb327ab3d8c28963a5
+SHA1: 2b952cc6b703442827f2ff2b6bf091727592c07c
+SHA256: 95d490e987f52b497dbc676cdea5e352825e348a03c59864c33733e551109239
+Section: Tweaks
+Description: Silence system screenshot sounds. Keep native volume-up screenshots and add volume-down screenshots using the Snapper 4 setting.
+Author: Local
+Name: Snapper 4 Screenshot Shortcut Remap
+
+Package: local.traitbridge17
+Version: 0.1.0
+Architecture: iphoneos-arm64e
+Maintainer: Local
+Depends: firmware (>= 17.0), firmware (<< 18.0), ellekit, dev.px86.encore-lite17 (>= 0.4.15-portfix3)
+Conflicts: local.chrometrait17
+Filename: debs/TraitBridge17.deb
+Size: 4316
+MD5sum: 1aa00ed9e8267d02187d44910a9b7d9d
+SHA1: 819913eebfee822a09f0ca287cb2dccf77890d8f
+SHA256: ea8950e6a1679390fa388814153fe9efacad845cf76419b29a085439b7d323d2
+Section: Tweaks
+Description: Experimental UIKit compatibility for Encore patched Teams, Chrome and Muse.
+Name: TraitBridge 17
+
