@@ -42,3 +42,18 @@ Section: Tweaks
 Description: Experimental UIKit compatibility for Encore patched Teams, Chrome and Muse.
 Name: TraitBridge 17
 
+Package: local.traitbridge17
+Version: 0.1.1
+Architecture: iphoneos-arm64e
+Maintainer: Local
+Depends: firmware (>= 17.0), firmware (<< 18.0), ellekit, dev.px86.encore-lite17 (>= 0.4.15-portfix3)
+Conflicts: local.chrometrait17
+Filename: debs/TraitBridge17_0.1.1.deb
+Size: 4744
+MD5sum: 45a7ac12f9eaf0539a85115efe7dc5f2
+SHA1: ff4e4587bd2422a3e6e3c3bc299385105d86f960
+SHA256: 0aff6f6f3335a2766e447256a66576ebeae37db1f65eed9b5eb9d8c1f0aea24f
+Section: Tweaks
+Description: Experimental UIKit compatibility for Encore patched Teams, Chrome and Muse.
+Name: TraitBridge 17
+

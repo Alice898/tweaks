@@ -6,12 +6,12 @@ Codename: stable
 Architectures: iphoneos-arm64e iphoneos-arm64 iphoneos-arm
 Components: main
 Description: Alice898 Sileo Repository
-Date: Sun, 27 Dec 2026 12:28:01 UTC
+Date: Sun, 27 Dec 2026 12:45:51 UTC
 MD5Sum:
- 38e8afb3d6933f6f2cb065a545605a8e 1677 Packages
- 86e7b3e4c590b099ee8bf3ccbffd4bca 882 Packages.gz
- 04fecfbf579b3b1506d3e0868e01fc9b 995 Packages.bz2
+ 03058863c5284f9c847f577e86bd10da 2240 Packages
+ b37cc56732aaa34a0ec25b4618242a56 991 Packages.gz
+ 1aadbe07e204fb7c172df2c48645e3b3 1143 Packages.bz2
 SHA256:
- 4332c044135a863ea9f690d6d1a57e8695ed495af13281f8f8fdfa5ac781859a 1677 Packages
- 33bcc0244ff654f11ede51fa2d34b061ea1e9c77e8fe02ceac2542a22b1d22d6 882 Packages.gz
- 4abf165516ae0ae9ac8bdac0e177c49abdae286daa40e3e85bd49277e7f5e81a 995 Packages.bz2
+ f730822b451b2b29d2b5bc9094b2da22f0ea899c46d1e87764c030c87f0fa334 2240 Packages
+ e62d8822e399b24668b7181a5d09c90f6a467f6fb54999903c4f52d2232e7874 991 Packages.gz
+ d0e3e9063c03eebd086db2a936cb7d474211fc5617487d1aa2605f6487ce53de 1143 Packages.bz2
