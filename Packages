@@ -1,3 +1,24 @@
+Package: com.kingpuffdaddi.control-center.ccvpn.egern
+Version: 1.0.6
+Architecture: iphoneos-arm64e
+Maintainer: https://trollstorex.github.io/repo/
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), com.opa334.ccsupport
+Conflicts: com.kingpuffdaddi.control-center.ccvpn, com.kingpuffdaddi.control-center.ccvpn.surge
+Replaces: com.kingpuffdaddi.control-center.ccvpn, com.kingpuffdaddi.control-center.ccvpn.surge
+Provides: com.kingpuffdaddi.control-center.ccvpn
+Filename: debs/com.kingpuffdaddi.control-center.ccvpn.egern_1.0.6_iphoneos-arm64e.deb
+Size: 31342
+MD5sum: 866ddceaa76d7bedae3c1a9c40ccdac2
+SHA1: 0e49a48cc07919eb0a56c3813597160df45e57af
+SHA256: 03ffd24ef579a2d7e69e7ab3c275f85dde3650ec945e8453bf4a624090bd4ef8
+Section: 控制中心
+Description: CCVPN 控制中心图标与名称修改为 cc egern
+Tag: purpose::extension
+Author: KingPuffdaddi
+Dev: kingpuffdaddi
+Name: cc egern
+
 Package: local.safarixreuse
 Version: 0.5.7
 Architecture: iphoneos-arm64e
@@ -26,34 +47,4 @@ Section: Tweaks
 Description: Silence system screenshot sounds. Keep native volume-up screenshots and add volume-down screenshots using the Snapper 4 setting.
 Author: Local
 Name: Snapper 4 Screenshot Shortcut Remap
-
-Package: local.traitbridge17
-Version: 0.1.0
-Architecture: iphoneos-arm64e
-Maintainer: Local
-Depends: firmware (>= 17.0), firmware (<< 18.0), ellekit, dev.px86.encore-lite17 (>= 0.4.15-portfix3)
-Conflicts: local.chrometrait17
-Filename: debs/TraitBridge17.deb
-Size: 4316
-MD5sum: 1aa00ed9e8267d02187d44910a9b7d9d
-SHA1: 819913eebfee822a09f0ca287cb2dccf77890d8f
-SHA256: ea8950e6a1679390fa388814153fe9efacad845cf76419b29a085439b7d323d2
-Section: Tweaks
-Description: Experimental UIKit compatibility for Encore patched Teams, Chrome and Muse.
-Name: TraitBridge 17
-
-Package: local.traitbridge17
-Version: 0.1.1
-Architecture: iphoneos-arm64e
-Maintainer: Local
-Depends: firmware (>= 17.0), firmware (<< 18.0), ellekit, dev.px86.encore-lite17 (>= 0.4.15-portfix3)
-Conflicts: local.chrometrait17
-Filename: debs/TraitBridge17_0.1.1.deb
-Size: 4744
-MD5sum: 45a7ac12f9eaf0539a85115efe7dc5f2
-SHA1: ff4e4587bd2422a3e6e3c3bc299385105d86f960
-SHA256: 0aff6f6f3335a2766e447256a66576ebeae37db1f65eed9b5eb9d8c1f0aea24f
-Section: Tweaks
-Description: Experimental UIKit compatibility for Encore patched Teams, Chrome and Muse.
-Name: TraitBridge 17
 
